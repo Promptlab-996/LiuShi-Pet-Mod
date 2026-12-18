@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>桌宠</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stage">
+    <div id="bubble" class="hidden"></div>
+    <img id="pet" alt="" draggable="false">
+  </div>
+  <div id="modal" class="hidden">
+    <div id="modal-box">
+      <div id="modal-title"></div>
+      <div id="modal-body"></div>
+      <textarea id="modal-input" class="hidden" rows="4"></textarea>
+      <label id="modal-check-row" class="hidden"><input type="checkbox" id="modal-check"> 下次不再显示</label>
+      <div id="modal-actions">
+        <button id="modal-cancel">取消</button>
+        <button id="modal-ok">确定</button>
+      </div>
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "liushi-pet-electron",
+  "version": "1.0.0",
+  "description": "LiuShi Pet Electron port (secondary development demo)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:demo": "electron . --pack=../../packs/demo-neko"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}

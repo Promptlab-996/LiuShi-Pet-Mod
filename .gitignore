@@ -1,0 +1,15 @@
+# 构建产物（体积大，可本地生成）
+build/
+dist/
+extracted/
+work/
+# 本地工具链
+tools/jdk*/
+tools/go/
+tools/*.jar
+tools/classes/
+tools/src/*.class
+# 依赖与系统文件
+port/electron/node_modules/
+*.class
+.DS_Store

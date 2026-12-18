@@ -1,0 +1,9 @@
+{
+  "addr": "127.0.0.1:8765",
+  "dataDir": "~/.liushi-pet",
+  "aiBaseURL": "https://api.openai.com/v1",
+  "aiAPIKey": "",
+  "aiModel": "gpt-4o-mini",
+  "aiSystemPrompt": "你是桌面宠物，性格豁达幽默，说话简短接地气，回答不超过60字。",
+  "ttsVoice": "Tingting"
+}
